@@ -1,0 +1,45 @@
+### Get all foods
+GET http://localhost:5000/api/foods
+
+### Add a new food
+POST http://localhost:5000/api/foods
+Content-Type: application/json
+
+{
+  "name": "Burger",
+  "price": 120
+}
+
+### Update food
+PUT http://localhost:5000/api/foods/1
+Content-Type: application/json
+
+{
+  "price": 150
+}
+
+### Delete food
+DELETE http://localhost:5000/api/foods/1
+
+### Get all orders
+GET http://localhost:5000/api/orders
+
+### Add a new order
+POST http://localhost:5000/api/orders
+Content-Type: application/json
+
+{
+  "foodId": 1,
+  "quantity": 2
+}
+
+### Update order
+PUT http://localhost:5000/api/orders/1
+Content-Type: application/json
+
+{
+  "status": "completed"
+}
+
+### Delete order
+DELETE http://localhost:5000/api/orders/1

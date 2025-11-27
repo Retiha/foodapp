@@ -1,0 +1,4 @@
+[
+  { "id": 1, "name": "Burger", "price": 120 },
+  { "id": 2, "name": "Pizza", "price": 250 }
+]
